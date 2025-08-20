@@ -1,0 +1,494 @@
+{
+  "name": "CloudScal3 Design System",
+  "version": "1.0.0",
+  "description": "Design tokens extracted from Figma design for CloudScal3 website",
+  "source": "https://www.figma.com/design/2BWsZJ2qRC9hBc2YGwupbp/CS3_Web_Mocks?node-id=98-1816",
+  "tokens": {
+    "colors": {
+      "primary": {
+        "green": {
+          "value": "#97F4BA",
+          "type": "color",
+          "description": "Primary brand color - bright green"
+        }
+      },
+      "background": {
+        "dark": {
+          "value": "#151515",
+          "type": "color",
+          "description": "Dark background color for navigation"
+        }
+      },
+      "text": {
+        "white": {
+          "value": "#ffffff",
+          "type": "color",
+          "description": "White text color"
+        },
+        "dark": {
+          "value": "#222222",
+          "type": "color",
+          "description": "Dark text color for buttons"
+        }
+      },
+      "gray": {
+        "0": {
+          "value": "#2D2F31",
+          "type": "color",
+          "description": "Dark gray for headings and text"
+        },
+        "1": {
+          "value": "#808991",
+          "type": "color",
+          "description": "Light gray for secondary text"
+        }
+      },
+      "secondary": {
+        "cream": {
+          "value": "#EDDDB6",
+          "type": "color",
+          "description": "Secondary cream color for icons and accents"
+        },
+        "softGreen": {
+          "value": "#D7F1D3",
+          "type": "color",
+          "description": "Soft green for secondary elements"
+        },
+        "softBlue": {
+          "value": "#A6C8FA",
+          "type": "color",
+          "description": "Soft blue for secondary elements"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": {
+        "primary": {
+          "value": "'Onest', sans-serif",
+          "type": "fontFamily",
+          "description": "Primary font family"
+        }
+      },
+      "fontSize": {
+        "navigation": {
+          "value": "24px",
+          "type": "fontSize",
+          "description": "Navigation menu text size"
+        },
+        "cta": {
+          "value": "21.5px",
+          "type": "fontSize",
+          "description": "Call-to-action button text size"
+        },
+        "hero": {
+          "value": "64px",
+          "type": "fontSize",
+          "description": "Hero section title size"
+        },
+        "sectionTitle": {
+          "value": "28px",
+          "type": "fontSize",
+          "description": "Section title size"
+        },
+        "productTitle": {
+          "value": "48px",
+          "type": "fontSize",
+          "description": "Product card title size"
+        },
+        "missionTitle": {
+          "value": "78.525px",
+          "type": "fontSize",
+          "description": "Mission section title size"
+        },
+        "ctaTitle": {
+          "value": "62.111px",
+          "type": "fontSize",
+          "description": "CTA section title size"
+        }
+      },
+      "fontWeight": {
+        "medium": {
+          "value": "500",
+          "type": "fontWeight",
+          "description": "Medium font weight for navigation"
+        },
+        "semibold": {
+          "value": "600",
+          "type": "fontWeight",
+          "description": "Semi-bold font weight for CTA button"
+        },
+        "bold": {
+          "value": "700",
+          "type": "fontWeight",
+          "description": "Bold font weight for headings"
+        }
+      },
+      "letterSpacing": {
+        "cta": {
+          "value": "-0.2986px",
+          "type": "letterSpacing",
+          "description": "Letter spacing for CTA button text"
+        },
+        "sectionTitle": {
+          "value": "1.3333px",
+          "type": "letterSpacing",
+          "description": "Letter spacing for section titles"
+        },
+        "missionTitle": {
+          "value": "-1.0906px",
+          "type": "letterSpacing",
+          "description": "Letter spacing for mission title"
+        },
+        "ctaTitle": {
+          "value": "-0.8627px",
+          "type": "letterSpacing",
+          "description": "Letter spacing for CTA title"
+        }
+      }
+    },
+    "spacing": {
+      "nav": {
+        "padding": {
+          "value": "0",
+          "type": "spacing",
+          "description": "Navigation padding"
+        },
+        "gap": {
+          "value": "10px",
+          "type": "spacing",
+          "description": "Gap between navigation elements"
+        }
+      },
+      "menu": {
+        "gap": {
+          "value": "12px",
+          "type": "spacing",
+          "description": "Gap between menu items"
+        }
+      },
+      "cta": {
+        "paddingX": {
+          "value": "24px",
+          "type": "spacing",
+          "description": "Horizontal padding for CTA button"
+        },
+        "paddingY": {
+          "value": "16px",
+          "type": "spacing",
+          "description": "Vertical padding for CTA button"
+        }
+      },
+      "section": {
+        "padding": {
+          "value": "80px",
+          "type": "spacing",
+          "description": "Section padding"
+        },
+        "gap": {
+          "value": "40px",
+          "type": "spacing",
+          "description": "Gap between sections"
+        }
+      }
+    },
+    "layout": {
+      "nav": {
+        "height": {
+          "value": "80px",
+          "type": "size",
+          "description": "Navigation bar height"
+        }
+      },
+      "logo": {
+        "width": {
+          "value": "110px",
+          "type": "size",
+          "description": "Logo width"
+        },
+        "height": {
+          "value": "39.333px",
+          "type": "size",
+          "description": "Logo height"
+        }
+      },
+      "container": {
+        "maxWidth": {
+          "value": "1716px",
+          "type": "size",
+          "description": "Maximum container width"
+        },
+        "padding": {
+          "value": "100px",
+          "type": "spacing",
+          "description": "Container horizontal padding"
+        }
+      },
+      "dropdown": {
+        "iconSize": {
+          "value": "12px",
+          "type": "size",
+          "description": "Dropdown arrow icon size"
+        }
+      },
+      "hero": {
+        "height": {
+          "value": "696px",
+          "type": "size",
+          "description": "Hero section height"
+        }
+      },
+      "productCard": {
+        "width": {
+          "value": "777px",
+          "type": "size",
+          "description": "Product card width"
+        },
+        "height": {
+          "value": "746px",
+          "type": "size",
+          "description": "Product card height"
+        },
+        "borderRadius": {
+          "value": "50px",
+          "type": "borderRadius",
+          "description": "Product card border radius"
+        }
+      }
+    },
+    "borderRadius": {
+      "cta": {
+        "value": "33.444px",
+        "type": "borderRadius",
+        "description": "Border radius for CTA button"
+      },
+      "section": {
+        "value": "50px",
+        "type": "borderRadius",
+        "description": "Border radius for sections"
+      },
+      "icon": {
+        "value": "25px",
+        "type": "borderRadius",
+        "description": "Border radius for icons"
+      }
+    },
+    "transitions": {
+      "speed": {
+        "default": {
+          "value": "0.3s",
+          "type": "time",
+          "description": "Default transition speed"
+        }
+      }
+    }
+  },
+  "breakpoints": {
+    "desktop": {
+      "value": "1200px",
+      "type": "breakpoint",
+      "description": "Desktop breakpoint"
+    },
+    "tablet": {
+      "value": "768px",
+      "type": "breakpoint",
+      "description": "Tablet breakpoint"
+    },
+    "mobile": {
+      "value": "480px",
+      "type": "breakpoint",
+      "description": "Mobile breakpoint"
+    }
+  },
+  "assets": {
+    "logo": {
+      "filename": "09d66a335eb01bfc9b56cf415ea73eb71a3e4655.png",
+      "type": "image",
+      "description": "CloudScal3 logo"
+    },
+    "dropdownIcon": {
+      "filename": "8a9de4abcc8b4bff1fb0c51b7fe47a6de1f00cd6.svg",
+      "type": "svg",
+      "description": "Dropdown arrow icon"
+    },
+    "heroBackground": {
+      "filename": "174af52dc7d350ec0499834476bc3836db4fa0fc.png",
+      "type": "image",
+      "description": "Hero section background image"
+    },
+    "finopsIcon": {
+      "filename": "5d01b2c17d4f428aa0c117b5ec0f71c6f0cdef7c.png",
+      "type": "image",
+      "description": "FinOps product icon"
+    },
+    "agentBillIcon": {
+      "filename": "1726a5876b752a9b3eab5c9f93f3365fae5f0e4b.png",
+      "type": "image",
+      "description": "Agent Bill product icon"
+    },
+    "checkIcon": {
+      "filename": "0c644c1053ccaae69cc9f7048ff2d47f7dbb177e.svg",
+      "type": "svg",
+      "description": "Check mark icon"
+    },
+    "checkIconAlt": {
+      "filename": "d186a8ff14d264fc03a198aa317841a1dcb733fe.svg",
+      "type": "svg",
+      "description": "Alternative check mark icon"
+    },
+    "arrowIcon": {
+      "filename": "7b969db9fb7cb41316e7492f7b5c9c4e79237a96.svg",
+      "type": "svg",
+      "description": "Arrow icon for sections"
+    },
+    "missionIcons": {
+      "build": {
+        "filename": "009c34724c045875f72cc55d30192907e5c8214d.svg",
+        "type": "svg",
+        "description": "Build & Market Solutions icon"
+      },
+      "security": {
+        "filename": "824b64b9fa7367d883ef00b35ab041cf1b14f06c.svg",
+        "type": "svg",
+        "description": "Customer AI Products icon"
+      },
+      "assessment": {
+        "filename": "056f4284fe982104456b65e32766e1e141432989.svg",
+        "type": "svg",
+        "description": "Deploy AI to AWS Marketplace icon"
+      }
+    },
+    "superpowersIcons": {
+      "memory": {
+        "filename": "d35db86d11e20f2702386b5ad8c7d01a91780758.svg",
+        "type": "svg",
+        "description": "Memory icon for superpowers"
+      },
+      "arrow": {
+        "filename": "31f99ade8b06792c3f18691b065f7e49cc3ad151.svg",
+        "type": "svg",
+        "description": "Arrow for superpowers"
+      }
+    },
+    "superpowersImage": {
+      "background": {
+        "filename": "adc4ff2a05a7c83664fbc499150211daebab1566.png",
+        "type": "image",
+        "description": "Superpowers section background"
+      },
+      "screenshot": {
+        "filename": "b0a4ed07e268c4047da29dcb67174cb8eb781c2e.png",
+        "type": "image",
+        "description": "Screenshot overlay"
+      }
+    },
+    "largeLogo": {
+      "filename": "0296f48e4d4297be9e9130a798e6ff2caab01ba2.png",
+      "type": "image",
+      "description": "Large CloudScal3 logo"
+    },
+    "dividerLine": {
+      "filename": "52d44a1797dd4af1f771b5e971b215b9746338d9.svg",
+      "type": "svg",
+      "description": "Divider line"
+    },
+    "resourceImages": {
+      "featured": {
+        "filename": "87a24ddaa67b69be3b6266b93432be2a85e35377.png",
+        "type": "image",
+        "description": "Featured resource image"
+      },
+      "pricing": {
+        "filename": "82731b6db25530167dadf305c1dd47eaa0c36adf.png",
+        "type": "image",
+        "description": "AWS Marketplace Pricing resource"
+      },
+      "partner": {
+        "filename": "4874172466434ac470b213ad796dbc6591b5f375.png",
+        "type": "image",
+        "description": "AWS Partner Programs resource"
+      },
+      "success": {
+        "filename": "ada9ab9daca18702320b07b677e89404a242ebbe.png",
+        "type": "image",
+        "description": "AWS Marketplace Success resource"
+      }
+    },
+    "socialIcons": {
+      "youtube": {
+        "filename": "dbd704d620688ee553c02df7fab2f623370132cf.svg",
+        "type": "svg",
+        "description": "YouTube social icon"
+      },
+      "linkedin": {
+        "filename": "1d8c25ea197dbd0d64d37602f82521784af4d639.svg",
+        "type": "svg",
+        "description": "LinkedIn social icon"
+      }
+    },
+    "ctaArrow": {
+      "filename": "0fac99c06930ad9fa3e34b4be42415c9f3944576.svg",
+      "type": "svg",
+      "description": "Arrow for CTA button"
+    }
+  },
+  "accessibility": {
+    "colorContrast": {
+      "minimum": "4.5:1",
+      "description": "Minimum color contrast ratio for WCAG AA"
+    },
+    "focusIndicator": {
+      "color": "#97F4BA",
+      "width": "2px",
+      "description": "Focus indicator styling"
+    }
+  },
+  "performance": {
+    "targets": {
+      "firstContentfulPaint": "< 1.5s",
+      "largestContentfulPaint": "< 2.5s",
+      "cumulativeLayoutShift": "< 0.1",
+      "firstInputDelay": "< 100ms"
+    }
+  },
+  "sections": {
+    "hero": {
+      "height": "696px",
+      "backgroundGradient": "linear-gradient(rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 84.615%), linear-gradient(132.652deg, rgba(24, 36, 67, 0.4) 29.826%, rgba(69, 74, 54, 0.8) 74.257%)",
+      "description": "Hero section with background image and overlay"
+    },
+    "products": {
+      "grid": "2 columns",
+      "cardHeight": "746px",
+      "description": "Products section with two main product cards"
+    },
+    "mission": {
+      "background": "#FFFFFF",
+      "borderRadius": "50px",
+      "description": "Mission section with white background"
+    },
+    "superpowers": {
+      "layout": "2 columns",
+      "imageHeight": "850px",
+      "description": "Superpowers section with image and content"
+    },
+    "whyChoose": {
+      "background": "#222222",
+      "borderRadius": "50px",
+      "description": "Why Choose Us section with dark background"
+    },
+    "resources": {
+      "layout": "Featured + List",
+      "description": "Resources section with featured article and list"
+    },
+    "cta": {
+      "background": "#FFFFFF",
+      "borderRadius": "50px",
+      "description": "Call to action section with white background"
+    },
+    "footer": {
+      "background": "#222222",
+      "borderRadius": "50px",
+      "description": "Footer section with dark background"
+    }
+  }
+}

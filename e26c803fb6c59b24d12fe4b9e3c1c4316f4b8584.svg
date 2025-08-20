@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon Container">
+<foreignObject x="-4.8" y="-4.8" width="69.6" height="69.6"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(2.4px);clip-path:url(#bgblur_0_562_255_clip_path);height:100%;width:100%"></div></foreignObject><g id="Base" data-figma-bg-blur-radius="4.8">
+<rect width="60" height="60" rx="27.6" fill="var(--fill-0, black)" fill-opacity="0.3"/>
+<rect x="1.2" y="1.2" width="57.6" height="57.6" rx="26.4" stroke="var(--stroke-0, #222222)" stroke-opacity="0.2" stroke-width="2.4"/>
+</g>
+<path id="Rectangle 998" d="M21.6 23.8599C21.6 21.719 23.8531 20.3265 25.768 21.284L38.0481 27.4241C40.1708 28.4854 40.1708 31.5146 38.0481 32.576L25.768 38.716C23.8531 39.6735 21.6 38.281 21.6 36.1401V23.8599Z" fill="var(--fill-0, #FAFAFA)" fill-opacity="0.8"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_562_255_clip_path" transform="translate(4.8 4.8)"><rect width="60" height="60" rx="27.6"/>
+</clipPath></defs>
+</svg>
